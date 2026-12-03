@@ -1,5 +1,11 @@
 # Calm room
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-calm-room — Forge app — offline, single-file, no account, no telemetry." width="100%">
+</p>
+<!-- visual:end -->
+
 A fire that burns down on its own, a place you can return to, and sand you can rake. **Nothing here
 scores you.**
 
